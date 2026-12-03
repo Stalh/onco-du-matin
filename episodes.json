@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "CBPC et tumeurs neuroendocrines thoraciques",
+    "summary": "Fiche 10 sur 36. Cancer bronchique à petites cellules du stade limité à la rechute, puis carcinoïdes et carcinome neuroendocrine à grandes cellules. Protocoles abordés : cisplatine étoposide avec radiothérapie puis durvalumab, carboplatine étoposide atezolizumab, platine étoposide durvalumab, tarlatamab, topotécan, lurbinectédine et CAV.",
+    "tag": "ep-2026-12-03",
+    "url": "https://github.com/Stalh/onco-du-matin/releases/download/ep-2026-12-03/onco-du-matin-2026-12-03.mp3",
+    "bytes": 8392364,
+    "duration": 1049,
+    "pub": "Thu, 03 Dec 2026 04:59:23 +0000",
+    "rev": 1
+  },
+  {
     "date": "2026-11-30",
     "title": "CBNPC avec addiction : ROS1, KRAS, BRAF, MET, RET (2/2)",
     "summary": "Fiche 9 sur 36. Altérations rares du CBNPC : ROS1, KRAS G12C, BRAF V600E, MET exon 14, RET, NTRK et HER2, et le poids du remboursement en France. Protocoles abordés : selpercatinib, sotorasib, dabrafenib trametinib, tépotinib et repotrectinib.",
